@@ -104,15 +104,15 @@ const AboutSection = () => {
                           },
                           {
                             label: 'Frameworks & Libraries',
-                            items: ['React', 'Tailwind', 'Pandas', 'NumPy', 'Scikit-learn',],
+                            items: ['React','Pandas', 'NumPy',],
                           },
                           {
                             label: 'Tools & Platforms',
-                            items: ['Figma', 'Vercel', 'Git', 'GitHub', 'Power BI', 'Canva', 'Excel'],
+                            items: ['Figma', 'Vercel', 'Git', 'GitHub', 'Word Press', 'Canva', 'Excel'],
                           },
                           {
                             label: 'AI & GenAI',
-                            items: ['Gemini', 'Claude', 'OpenAI', 'Prompt engineering'],
+                            items: ['Gemini', 'Claude', 'Prompt engineering'],
                           },
                         ].map((group) => (
                           <div
