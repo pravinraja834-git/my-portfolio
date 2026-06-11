@@ -119,12 +119,6 @@ const ContactSection = () => {
           >
             © 2026 Pravinraj Raja
           </span>
-          <span
-            className="font-light uppercase tracking-widest text-[#D7E2EA]/50 text-xs sm:text-sm"
-            style={{ fontSize: 'clamp(0.7rem, 1vw, 0.85rem)' }}
-          >
-            Designed & built in Delhi
-          </span>
         </div>
       </FadeIn>
     </section>
